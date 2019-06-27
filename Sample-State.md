@@ -6,7 +6,7 @@
       1: {
         id: 1,
         name: "Engineering"
-        description: "Back-end team"
+        description: "Backend team"
         memberIds: [1]
         projectIds: [1, 2]
       },
