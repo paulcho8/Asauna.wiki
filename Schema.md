@@ -1,6 +1,6 @@
-Database Schema
+#Database Schema
 
-#H1 users
+#users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
