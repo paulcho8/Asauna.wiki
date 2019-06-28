@@ -61,28 +61,28 @@
         name: "Add Button"
         description: "Create a button for form"
         due_date: "June 25"
-        user_id: 1
+        userId: 1
       },
       2: {
         id: 2
         name: "Make Ad"
         description: "Post an Ad"
         due_date: "May 29"
-        user_id: 2
+        userId: 2
       },
       3: {
         id: 3
         name: "Purchase flyers"
         description: "500 flyers"
         due_date: "June 2"
-        user_id: 2
+        userId: 2
       },
       4: {
         id: 4
         name: "Convention"
         description: "Network with potential customers"
         due_date: "June 4"
-        user_id: 3
+        userId: 3
       },
     }
   },
