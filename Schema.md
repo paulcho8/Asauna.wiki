@@ -24,9 +24,6 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `workspace_id` references `workspaces`
-* `user_id` references `workspaces`
-
 
 ## **`workspaces_users (join table)`**
 
@@ -40,6 +37,8 @@
 
 * index on `workspace_id`
 * index on `user_id`
+* `workspace_id` references `workspaces`
+* `user_id` references `workspaces`
 
 ## **`projects`**
 
