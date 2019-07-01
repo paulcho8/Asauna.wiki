@@ -6,7 +6,7 @@
 |:------------------|:----------|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null                  |
-| `description`     | text      | allow_nil                 |
+| `description`     | text      |                |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -62,11 +62,11 @@
 | column name       | data type | details                        |
 |:------------------|:----------|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `name`            | string    | allow_nil                      |
-| `description`     | text      | allow_nil                      |
-| `due_date`        | date      | allow_nil                      |
+| `name`            | string    |                                |
+| `description`     | text      |                                |
+| `due_date`        | date      |                                |
 | `user_id`         | integer   | not null, indexed, foreign_key |
-| `project_id`      | integer   | allow_nil, foreign_key         |
+| `project_id`      | integer   | foreign_key                    |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
