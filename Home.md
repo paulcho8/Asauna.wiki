@@ -2,7 +2,7 @@ Welcome to the Asauna wiki!
 
 # Asauna Design Documents
 
-[Asauna Live](asana.com)
+[Asauna Live](https://asana.com)
 
 * [MVP List](https://github.com/eightseconds/Asauna/wiki/MVP-List)
 * [Schema](https://github.com/eightseconds/Asauna/wiki/Schema)
