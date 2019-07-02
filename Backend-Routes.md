@@ -23,8 +23,8 @@
 * `DELETE /api/projects/:id` - delete a project
 
 ## `tasks`
-* `GET /api/tasks/` - returns relevant tasks
+* `GET /api/workspaces/:workspace_id/tasks/` - returns relevant tasks
 * `GET /api/tasks/:id` - returns task
-* `POST /api/tasks` - create a new task
+* `POST /api/workspaces/:workspace_id/tasks` - create a new task
 * `PATCH /api/tasks/:id` - edit a task
 * `DELETE /api/tasks` - delete a task
