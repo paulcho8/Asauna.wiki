@@ -66,12 +66,15 @@
 | `description`     | text      |                                |
 | `due_date`        | date      |                                |
 | `user_id`         | integer   | not null, indexed, foreign_key |
+| `workspace_id`    | integer   | not null, indexed, foreign_key |
 | `project_id`      | integer   | foreign_key                    |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 * index on `user_id`
+* index on `workspace_id`
 * index on `project_id`
 * `user_id` references `users(author)`
+* `workspace_id` references `workspace`
 * `project_id` references `projects`
 
