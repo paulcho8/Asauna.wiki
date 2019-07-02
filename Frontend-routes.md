@@ -2,10 +2,10 @@
 Our components are organized as follows:
 * `Root`
    * `App`
-      * `NavBar`
+      * `SideBar`
       * (main component)
 
-The following routes, defined in `App`, will render components under the `NavBar`
+The following routes, defined in `App`, will render components under the `SideBar`
 
 * `/`
    * `Splash`
