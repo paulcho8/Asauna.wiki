@@ -15,8 +15,8 @@ The following routes, defined in `App`, will render components under the `NavBar
    * `ProfileComponent`
    * `ProjectIndex`
      * `ProjectIndexItem`
-   * `TaskIndex`
-     * `TaskIndexItem`
+   * `HomeTaskIndex`
+     * `HomeTaskIndexItem`
 * `/workspaces/:workspaceId`
    * `WorkspaceShow`
 * `/workspaces/new`
