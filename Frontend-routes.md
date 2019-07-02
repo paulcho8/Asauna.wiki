@@ -24,7 +24,7 @@ The following routes, defined in `App`, will render components under the `NavBar
 * `/workspaces/projects/new`
    * `ProjectForm`
 * `/workspaces/projects/:projectId/`
-   * `ProjectEditForm` in `ProjectShow`
+   * `ProjectEditForm` in `ProjectShow` as modal
 * `/tasks`
    * `TaskIndex`
 
