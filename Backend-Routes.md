@@ -16,10 +16,10 @@
 * `PATCH /api/workspaces/:id` - edit a workspace
 
 ## `projects`
-* `GET /api/projects/:id` - returns project
-* `POST /api/projects` - create a new project
-* `PATCH /api/projects/:id` - edit a project
-* `DELETE /api/projects` - delete a project
+* `GET /api/workspaces/:id/projects/:id` - returns project
+* `POST /api/workspaces/:id/projects` - create a new project
+* `PATCH /api/workspaces/:id/projects/:id` - edit a project
+* `DELETE /api/workspaces/:id/projects` - delete a project
 
 ## `tasks`
 * `GET /api/tasks/:id` - returns task
