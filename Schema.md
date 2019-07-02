@@ -71,6 +71,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 * index on `user_id`
+* index on `project_id`
 * `user_id` references `users(author)`
 * `project_id` references `projects`
 
