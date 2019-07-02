@@ -9,6 +9,8 @@
         description: "Backend team"
         memberIds: [1]
         projectIds: [1, 2]
+        taskIds: [1]
+
       },
       2: {
         id: 2,
@@ -16,6 +18,8 @@
         description: "Marketing team"
         memberIds: [2, 3]
         projectIds: [3]
+        taskIds: [2, 3, 4]
+
       },
     },
     users: {
