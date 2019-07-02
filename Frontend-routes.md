@@ -19,16 +19,12 @@ The following routes, defined in `App`, will render components under the `NavBar
      * `HomeTaskIndexItem`
 * `/workspaces/:workspaceId`
    * `WorkspaceShow`
-* `/workspaces/new`
-   * `WorkspaceForm`
-* `/workspaces/:workspaceId/edit`
-   * `WorkspaceEditForm`
-* `/projects/:projectId`
+* `/workspaces/projects/:projectId`
    * `ProjectShow`
-* `/projects/new`
+* `/workspaces/projects/new`
    * `ProjectForm`
-* `/projects/:projectId/edit`
-   * `ProjectEditForm`
+* `/workspaces/projects/:projectId/`
+   * `ProjectEditForm` in `ProjectShow`
 * `/tasks`
    * `TaskIndex`
 
