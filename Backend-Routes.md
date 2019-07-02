@@ -17,7 +17,7 @@
 
 ## `projects`
 * `GET /api/workspaces/:workspace_id/projects/` - returns relevant projects
-* `GET /api/workspaces/:workspace_id/projects/:id` - returns project
+* `GET /api/projects/:id` - returns project
 * `POST /api/workspaces/:workspace_id/projects` - create a new project
 * `PATCH /api/projects/:id` - edit a project
 * `DELETE /api/projects/:id` - delete a project
