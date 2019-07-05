@@ -7,19 +7,12 @@
         id: 1,
         name: "Engineering"
         description: "Backend team"
-        memberIds: [1]
-        projectIds: [1, 2]
-        taskIds: [1]
 
       },
       2: {
         id: 2,
         name: "Marketing"
         description: "Marketing team"
-        memberIds: [2, 3]
-        projectIds: [3]
-        taskIds: [2, 3, 4]
-
       },
     },
     users: {
@@ -27,36 +20,30 @@
         id: 1,
         name: "Paul Cho"
         email: "pcho@asauna.com"
-        createdTaskIds: [1]        
       },
       2: {
         id: 2,
         name: "Julie Suh"
         email: "jsuh@asauna.com"
-        createdTaskIds: [2, 3]        
       },
       3: {
         id: 3,
         name: "Eric Suh"
-        email: "esuh@asauna.com"
-        createdTaskIds: [4]        
+        email: "esuh@asauna.com"      
       },
     },
     projects: {
       1: {
         id: 1
         name: "Cool Feature"
-        userIds: [1]
       },
       2: {
         id: 2
         name: "Another Cool Feature"
-        userIds: [1]
       },
       3: {
         id: 3
         name: "Marketing Strategy"
-        userIds: [2, 3]
       },
     }
     tasks: {
