@@ -32,6 +32,20 @@
         email: "esuh@asauna.com"      
       },
     },
+    workspaceUsers: {
+      1: {
+        user_id: 1
+        workspace_id: 1
+      },
+      2: {
+        user_id: 2
+        workspace_id: 2
+      },
+      3: {
+        user_id: 3
+        workspace_id: 2    
+      },
+    },
     projects: {
       1: {
         id: 1
